@@ -1,0 +1,14 @@
+{
+  "id": "com.custom.ytpluscustom",
+  "name": "YouTube Plus UI (Custom)",
+  "version": "1.0.0",
+  "author": "Custom",
+  "description": "Hides Shorts, Create & extra tabs, removes nav labels, hides Cast/Notifs/Voice buttons, and sets lavender progress bar.",
+  "app": "com.google.ios.youtube",
+  "prefs": [
+    { "key": "hideShorts", "title": "Hide Shorts & Extra Tabs", "kind": "switch", "default": true },
+    { "key": "hideLabels", "title": "Hide Bottom Tab Labels", "kind": "switch", "default": true },
+    { "key": "hideHeaderBtns", "title": "Hide Cast / Notifs / Voice Buttons", "kind": "switch", "default": true },
+    { "key": "purpleBar", "title": "Custom Lavender Progress Bar", "kind": "switch", "default": true }
+  ]
+}
